@@ -62,8 +62,8 @@ await runBars({
         }
       }
     } else {
-      // Exit: sell entire position when close >= entryClose + 60bps, or close <= entryClose - 100bps, or SMA(60) falling
-      const takeProfit = entryClose !== null && close * 10000n >= entryClose * 10060n;
+      // Exit: sell entire position when close >= entryClose + 55bps, or close <= entryClose - 100bps, or SMA(60) falling
+      const takeProfit = entryClose !== null && close * 10000n >= entryClose * 10055n;
       const stopLoss = entryClose !== null && close * 10000n <= entryClose * 9900n;
       const trendReversal = falling;
 
